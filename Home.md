@@ -15,4 +15,4 @@ Existen 2 maneras de crear carpetas, default y asignadas por el usuario.
 
 
 
-                                        Todos los derechos reservados IDEAN 2017
+        
